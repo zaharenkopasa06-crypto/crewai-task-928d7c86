@@ -1,0 +1,15 @@
+{
+  "context": "",
+  "history": [],
+  "manager": {
+    "id": "0cf64349-9bbb-47a5-9fcd-c3fa7a91791d",
+    "role": "backend"
+  },
+  "task_id": "928d7c86-047f-40a2-8fde-0389f7e37380",
+  "workers": [
+    {
+      "role": "developer",
+      "description": "Backend developer"
+    }
+  ]
+}
